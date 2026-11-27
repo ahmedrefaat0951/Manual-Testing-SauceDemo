@@ -299,3 +299,35 @@ After dismissing the alert, the selected sorting option remained Name (A to Z), 
 ### Status
 
 **FAIL ❌**
+
+## TC-053 — Verify Products Can Be Added to Cart
+
+**Preconditions:** User is logged in as `error_user` and is on the Products page.
+
+### Test Data
+
+- Products:
+  - `Sauce Labs Backpack`
+  - `Sauce Labs Bike Light`
+  - `Sauce Labs Bolt T-Shirt`
+  - `Sauce Labs Fleece Jacket`
+  - `Sauce Labs Onesie`
+  - `Test.allTheThings() T-Shirt (Red)`
+
+### Steps
+
+1. Click the **Add to cart** button for each product.
+2. Observe the button and the Cart icon state after each attempt.
+
+### Expected Result
+
+Each selected product is added to the Cart.
+
+### Actual Result
+
+- `Sauce Labs Backpack`, `Sauce Labs Bike Light`, and `Sauce Labs Onesie` were added to the Cart successfully.
+- `Sauce Labs Bolt T-Shirt`, `Sauce Labs Fleece Jacket`, and `Test.allTheThings() T-Shirt (Red)` were not added to the Cart.
+
+### Status
+
+**FAIL ❌**
