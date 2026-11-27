@@ -446,3 +446,24 @@ Clicking **Continue** proceeded to the **Checkout: Overview** page despite the *
 ### Status
 
 **FAIL ❌**
+
+## TC-058 — Verify Checkout Can Be Completed
+
+**Preconditions:** User is logged in as `error_user`, has products in the Cart, and is on the Checkout: Overview page.
+
+### Steps
+
+1. Click the **Finish** button.
+2. Observe the resulting page and checkout status.
+
+### Expected Result
+
+The checkout process is completed, and the **Checkout: Complete** page is displayed with an order confirmation message.
+
+### Actual Result
+
+Clicking the **Finish** button had no effect. The user remained on the **Checkout: Overview** page, and no order confirmation or completion message was displayed.
+
+### Status
+
+**FAIL ❌**
