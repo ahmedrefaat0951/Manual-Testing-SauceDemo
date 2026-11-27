@@ -356,3 +356,34 @@ The selected products were not removed from the Cart. The **Remove** buttons rem
 ### Status
 
 **FAIL ❌**
+
+## TC-055 — Verify Product Descriptions on Product Details Pages
+
+**Preconditions:** User is logged in as `error_user` and is on the Products page.
+
+### Test Data
+
+- Products:
+  - `Sauce Labs Backpack`
+  - `Sauce Labs Bike Light`
+  - `Sauce Labs Bolt T-Shirt`
+  - `Sauce Labs Fleece Jacket`
+  - `Sauce Labs Onesie`
+  - `Test.allTheThings() T-Shirt (Red)`
+
+### Steps
+
+1. Open each product's **Product Details** page by clicking its title.
+2. Observe the product description on each page.
+
+### Expected Result
+
+Each **Product Details** page displays the corresponding product description.
+
+### Actual Result
+
+The product descriptions were missing from all six **Product Details** pages.
+
+### Status
+
+**FAIL ❌**
