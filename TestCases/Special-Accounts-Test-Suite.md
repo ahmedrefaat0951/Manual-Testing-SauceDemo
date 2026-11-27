@@ -387,3 +387,32 @@ The product descriptions were missing from all six **Product Details** pages.
 ### Status
 
 **FAIL ❌**
+
+## TC-056 — Verify Customer Information Fields Accept Input
+
+**Preconditions:** User is logged in as `error_user`, has products in the Cart, and is on the Checkout: Your Information page.
+
+### Test Data
+
+- First Name: `Ahmed`
+- Last Name: `Refaat`
+- ZIP Code: `1234`
+
+### Steps
+
+1. Enter `Ahmed` in the First Name field.
+2. Attempt to enter `Refaat` in the Last Name field.
+3. Enter `1234` in the ZIP Code field.
+4. Observe the field values.
+
+### Expected Result
+
+All customer information fields accept the entered values.
+
+### Actual Result
+
+The First Name and ZIP Code fields accepted their respective values. However, the Last Name field did not accept any input, whether entered manually or through Google Autofill.
+
+### Status
+
+**FAIL ❌**
