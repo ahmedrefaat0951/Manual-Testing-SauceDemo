@@ -416,3 +416,33 @@ The First Name and ZIP Code fields accepted their respective values. However, th
 ### Status
 
 **FAIL ❌**
+
+## TC-057 — Verify Checkout Requires Customer Information
+
+**Preconditions:** User is logged in as `error_user`, has products in the Cart, and is on the Checkout: Your Information page.
+
+### Test Data
+
+- First Name: `Ahmed`
+- Last Name: *(Empty)*
+- ZIP Code: `1234`
+
+### Steps
+
+1. Enter `Ahmed` in the First Name field.
+2. Leave the **Last Name** field empty.
+3. Enter `1234` in the ZIP Code field.
+4. Click **Continue**.
+5. Observe the resulting page.
+
+### Expected Result
+
+The user should remain on the **Checkout: Your Information** page, and a validation message should indicate that the **Last Name** field is required.
+
+### Actual Result
+
+Clicking **Continue** proceeded to the **Checkout: Overview** page despite the **Last Name** field being empty.
+
+### Status
+
+**FAIL ❌**
